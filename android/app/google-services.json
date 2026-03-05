@@ -1,0 +1,154 @@
+{
+  "project_info": {
+    "project_number": "346075878440",
+    "project_id": "interview-task-d18ae",
+    "storage_bucket": "interview-task-d18ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346075878440:android:3760b38ea8796b3a9dd11d",
+        "android_client_info": {
+          "package_name": "com.example.ba_prerna_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "346075878440-strim2hq9ihcg2d5arfqvnj4ha9rgcup.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq1UqpUddiZCqMEcBFsil6Yiri62t6-xU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "346075878440-strim2hq9ihcg2d5arfqvnj4ha9rgcup.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "346075878440-e8rdjarcsnvopu34061mf9akbsh1g9r5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dapp.ios"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346075878440:android:8d04568178c46c319dd11d",
+        "android_client_info": {
+          "package_name": "com.example.ba_two"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "346075878440-strim2hq9ihcg2d5arfqvnj4ha9rgcup.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq1UqpUddiZCqMEcBFsil6Yiri62t6-xU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "346075878440-strim2hq9ihcg2d5arfqvnj4ha9rgcup.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "346075878440-e8rdjarcsnvopu34061mf9akbsh1g9r5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dapp.ios"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346075878440:android:d73f00fd923696c39dd11d",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_major"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "346075878440-strim2hq9ihcg2d5arfqvnj4ha9rgcup.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq1UqpUddiZCqMEcBFsil6Yiri62t6-xU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "346075878440-strim2hq9ihcg2d5arfqvnj4ha9rgcup.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "346075878440-e8rdjarcsnvopu34061mf9akbsh1g9r5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dapp.ios"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346075878440:android:1c5ff3e64199b71a9dd11d",
+        "android_client_info": {
+          "package_name": "com.goldcash.io"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "346075878440-strim2hq9ihcg2d5arfqvnj4ha9rgcup.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq1UqpUddiZCqMEcBFsil6Yiri62t6-xU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "346075878440-strim2hq9ihcg2d5arfqvnj4ha9rgcup.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "346075878440-e8rdjarcsnvopu34061mf9akbsh1g9r5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dapp.ios"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
